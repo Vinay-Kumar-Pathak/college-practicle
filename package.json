@@ -1,0 +1,12 @@
+{
+  "name": "mini-user-api",
+  "version": "1.0.0",
+  "description": "Simple Express backend demonstrating routing, middleware, and basic auth",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}
